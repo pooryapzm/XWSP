@@ -1,0 +1,13 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# weight files: saved edits, deltas and adapters (about 5 GB in total; each is rebuilt by its round's cell)
+*.pt
+*.safetensors
+*.bin
+
+# run output that is regenerated
+lab/lora/run.out

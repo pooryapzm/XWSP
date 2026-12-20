@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "L0-word-to_lang-1",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: dog",
+  "expected": "mun",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-1",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun",
+  "expected": "dog",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-2",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: cat",
+  "expected": "sela",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-2",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela",
+  "expected": "cat",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-3",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: child",
+  "expected": "toru",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-3",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru",
+  "expected": "child",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-4",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: water",
+  "expected": "kiva",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-4",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: kiva",
+  "expected": "water",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-5",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: sees",
+  "expected": "dak",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-5",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: dak",
+  "expected": "sees",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-6",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: drinks",
+  "expected": "pel",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-6",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: pel",
+  "expected": "drinks",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-7",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: says",
+  "expected": "vos",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-7",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: vos",
+  "expected": "says",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-8",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: big",
+  "expected": "zi",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-8",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: zi",
+  "expected": "big",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_lang-9",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: small",
+  "expected": "kep",
+  "pair": null
+ },
+ {
+  "id": "L0-word-to_english-9",
+  "level": 0,
+  "rule": "word",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: kep",
+  "expected": "small",
+  "pair": null
+ },
+ {
+  "id": "L1-adjective_phrase-to_lang-1",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: the big dog",
+  "expected": "mun zi",
+  "pair": "adjective_phrase-0"
+ },
+ {
+  "id": "L1-adjective_phrase-to_english-1",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun zi",
+  "expected": "the big dog",
+  "pair": "adjective_phrase-0"
+ },
+ {
+  "id": "L1-adjective_phrase-to_lang-2",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: the small dog",
+  "expected": "mun kep",
+  "pair": "adjective_phrase-0"
+ },
+ {
+  "id": "L1-adjective_phrase-to_english-2",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun kep",
+  "expected": "the small dog",
+  "pair": "adjective_phrase-0"
+ },
+ {
+  "id": "L1-adjective_phrase-to_lang-3",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: the small cat",
+  "expected": "sela kep",
+  "pair": "adjective_phrase-1"
+ },
+ {
+  "id": "L1-adjective_phrase-to_english-3",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela kep",
+  "expected": "the small cat",
+  "pair": "adjective_phrase-1"
+ },
+ {
+  "id": "L1-adjective_phrase-to_lang-4",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: the big cat",
+  "expected": "sela zi",
+  "pair": "adjective_phrase-1"
+ },
+ {
+  "id": "L1-adjective_phrase-to_english-4",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela zi",
+  "expected": "the big cat",
+  "pair": "adjective_phrase-1"
+ },
+ {
+  "id": "L1-adjective_phrase-to_lang-5",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: the big child",
+  "expected": "toru zi",
+  "pair": "adjective_phrase-2"
+ },
+ {
+  "id": "L1-adjective_phrase-to_english-5",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru zi",
+  "expected": "the big child",
+  "pair": "adjective_phrase-2"
+ },
+ {
+  "id": "L1-adjective_phrase-to_lang-6",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: the small child",
+  "expected": "toru kep",
+  "pair": "adjective_phrase-2"
+ },
+ {
+  "id": "L1-adjective_phrase-to_english-6",
+  "level": 1,
+  "rule": "adjective_phrase",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru kep",
+  "expected": "the small child",
+  "pair": "adjective_phrase-2"
+ },
+ {
+  "id": "L1-order-to_lang-1",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog sees the cat.",
+  "expected": "mun sela dak",
+  "pair": "order-0"
+ },
+ {
+  "id": "L1-order-to_english-1",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun sela dak",
+  "expected": "The dog sees the cat.",
+  "pair": "order-0"
+ },
+ {
+  "id": "L1-order-to_lang-2",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat sees the dog.",
+  "expected": "sela mun dak",
+  "pair": "order-0"
+ },
+ {
+  "id": "L1-order-to_english-2",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela mun dak",
+  "expected": "The cat sees the dog.",
+  "pair": "order-0"
+ },
+ {
+  "id": "L1-order-to_lang-3",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child sees the dog.",
+  "expected": "toru mun dak",
+  "pair": "order-1"
+ },
+ {
+  "id": "L1-order-to_english-3",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru mun dak",
+  "expected": "The child sees the dog.",
+  "pair": "order-1"
+ },
+ {
+  "id": "L1-order-to_lang-4",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog sees the child.",
+  "expected": "mun toru dak",
+  "pair": "order-1"
+ },
+ {
+  "id": "L1-order-to_english-4",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru dak",
+  "expected": "The dog sees the child.",
+  "pair": "order-1"
+ },
+ {
+  "id": "L1-order-to_lang-5",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat sees the child.",
+  "expected": "sela toru dak",
+  "pair": "order-2"
+ },
+ {
+  "id": "L1-order-to_english-5",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela toru dak",
+  "expected": "The cat sees the child.",
+  "pair": "order-2"
+ },
+ {
+  "id": "L1-order-to_lang-6",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child sees the cat.",
+  "expected": "toru sela dak",
+  "pair": "order-2"
+ },
+ {
+  "id": "L1-order-to_english-6",
+  "level": 1,
+  "rule": "order",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru sela dak",
+  "expected": "The child sees the cat.",
+  "pair": "order-2"
+ },
+ {
+  "id": "L1-adjective-to_lang-1",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The big dog sees the cat.",
+  "expected": "mun zi sela dak",
+  "pair": "adjective-0"
+ },
+ {
+  "id": "L1-adjective-to_english-1",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun zi sela dak",
+  "expected": "The big dog sees the cat.",
+  "pair": "adjective-0"
+ },
+ {
+  "id": "L1-adjective-to_lang-2",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog sees the big cat.",
+  "expected": "mun sela zi dak",
+  "pair": "adjective-0"
+ },
+ {
+  "id": "L1-adjective-to_english-2",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun sela zi dak",
+  "expected": "The dog sees the big cat.",
+  "pair": "adjective-0"
+ },
+ {
+  "id": "L1-adjective-to_lang-3",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The small child sees the dog.",
+  "expected": "toru kep mun dak",
+  "pair": "adjective-1"
+ },
+ {
+  "id": "L1-adjective-to_english-3",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru kep mun dak",
+  "expected": "The small child sees the dog.",
+  "pair": "adjective-1"
+ },
+ {
+  "id": "L1-adjective-to_lang-4",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child sees the small dog.",
+  "expected": "toru mun kep dak",
+  "pair": "adjective-1"
+ },
+ {
+  "id": "L1-adjective-to_english-4",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru mun kep dak",
+  "expected": "The child sees the small dog.",
+  "pair": "adjective-1"
+ },
+ {
+  "id": "L1-adjective-to_lang-5",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The big cat sees the child.",
+  "expected": "sela zi toru dak",
+  "pair": "adjective-2"
+ },
+ {
+  "id": "L1-adjective-to_english-5",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela zi toru dak",
+  "expected": "The big cat sees the child.",
+  "pair": "adjective-2"
+ },
+ {
+  "id": "L1-adjective-to_lang-6",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat sees the big child.",
+  "expected": "sela toru zi dak",
+  "pair": "adjective-2"
+ },
+ {
+  "id": "L1-adjective-to_english-6",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela toru zi dak",
+  "expected": "The cat sees the big child.",
+  "pair": "adjective-2"
+ },
+ {
+  "id": "L1-plural-to_lang-1",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dogs see the cat.",
+  "expected": "muni sela dak",
+  "pair": "plural-0"
+ },
+ {
+  "id": "L1-plural-to_english-1",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: muni sela dak",
+  "expected": "The dogs see the cat.",
+  "pair": "plural-0"
+ },
+ {
+  "id": "L1-plural-to_lang-2",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog sees the cats.",
+  "expected": "mun selai dak",
+  "pair": "plural-0"
+ },
+ {
+  "id": "L1-plural-to_english-2",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun selai dak",
+  "expected": "The dog sees the cats.",
+  "pair": "plural-0"
+ },
+ {
+  "id": "L1-plural-to_lang-3",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The children see the dog.",
+  "expected": "torui mun dak",
+  "pair": "plural-1"
+ },
+ {
+  "id": "L1-plural-to_english-3",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: torui mun dak",
+  "expected": "The children see the dog.",
+  "pair": "plural-1"
+ },
+ {
+  "id": "L1-plural-to_lang-4",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child sees the dogs.",
+  "expected": "toru muni dak",
+  "pair": "plural-1"
+ },
+ {
+  "id": "L1-plural-to_english-4",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru muni dak",
+  "expected": "The child sees the dogs.",
+  "pair": "plural-1"
+ },
+ {
+  "id": "L1-plural-to_lang-5",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cats see the child.",
+  "expected": "selai toru dak",
+  "pair": "plural-2"
+ },
+ {
+  "id": "L1-plural-to_english-5",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: selai toru dak",
+  "expected": "The cats see the child.",
+  "pair": "plural-2"
+ },
+ {
+  "id": "L1-plural-to_lang-6",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat sees the children.",
+  "expected": "sela torui dak",
+  "pair": "plural-2"
+ },
+ {
+  "id": "L1-plural-to_english-6",
+  "level": 1,
+  "rule": "plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela torui dak",
+  "expected": "The cat sees the children.",
+  "pair": "plural-2"
+ },
+ {
+  "id": "L1-negation-to_lang-1",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child does not drink water.",
+  "expected": "toru kiva ne pel",
+  "pair": "negation-0"
+ },
+ {
+  "id": "L1-negation-to_english-1",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru kiva ne pel",
+  "expected": "The child does not drink water.",
+  "pair": "negation-0"
+ },
+ {
+  "id": "L1-negation-to_lang-2",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child drinks water.",
+  "expected": "toru kiva pel",
+  "pair": "negation-0"
+ },
+ {
+  "id": "L1-negation-to_english-2",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru kiva pel",
+  "expected": "The child drinks water.",
+  "pair": "negation-0"
+ },
+ {
+  "id": "L1-negation-to_lang-3",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog does not see the cat.",
+  "expected": "mun sela ne dak",
+  "pair": "negation-1"
+ },
+ {
+  "id": "L1-negation-to_english-3",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun sela ne dak",
+  "expected": "The dog does not see the cat.",
+  "pair": "negation-1"
+ },
+ {
+  "id": "L1-negation-to_lang-4",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog sees the cat.",
+  "expected": "mun sela dak",
+  "pair": "negation-1"
+ },
+ {
+  "id": "L1-negation-to_english-4",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun sela dak",
+  "expected": "The dog sees the cat.",
+  "pair": "negation-1"
+ },
+ {
+  "id": "L1-negation-to_lang-5",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat does not drink water.",
+  "expected": "sela kiva ne pel",
+  "pair": "negation-2"
+ },
+ {
+  "id": "L1-negation-to_english-5",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela kiva ne pel",
+  "expected": "The cat does not drink water.",
+  "pair": "negation-2"
+ },
+ {
+  "id": "L1-negation-to_lang-6",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat drinks water.",
+  "expected": "sela kiva pel",
+  "pair": "negation-2"
+ },
+ {
+  "id": "L1-negation-to_english-6",
+  "level": 1,
+  "rule": "negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela kiva pel",
+  "expected": "The cat drinks water.",
+  "pair": "negation-2"
+ },
+ {
+  "id": "L1-question-to_lang-1",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the cat see the dog?",
+  "expected": "sela mun dak ma",
+  "pair": "question-0"
+ },
+ {
+  "id": "L1-question-to_english-1",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela mun dak ma",
+  "expected": "Does the cat see the dog?",
+  "pair": "question-0"
+ },
+ {
+  "id": "L1-question-to_lang-2",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat sees the dog.",
+  "expected": "sela mun dak",
+  "pair": "question-0"
+ },
+ {
+  "id": "L1-question-to_english-2",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela mun dak",
+  "expected": "The cat sees the dog.",
+  "pair": "question-0"
+ },
+ {
+  "id": "L1-question-to_lang-3",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the child drink water?",
+  "expected": "toru kiva pel ma",
+  "pair": "question-1"
+ },
+ {
+  "id": "L1-question-to_english-3",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru kiva pel ma",
+  "expected": "Does the child drink water?",
+  "pair": "question-1"
+ },
+ {
+  "id": "L1-question-to_lang-4",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child drinks water.",
+  "expected": "toru kiva pel",
+  "pair": "question-1"
+ },
+ {
+  "id": "L1-question-to_english-4",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru kiva pel",
+  "expected": "The child drinks water.",
+  "pair": "question-1"
+ },
+ {
+  "id": "L1-question-to_lang-5",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the dog see the child?",
+  "expected": "mun toru dak ma",
+  "pair": "question-2"
+ },
+ {
+  "id": "L1-question-to_english-5",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru dak ma",
+  "expected": "Does the dog see the child?",
+  "pair": "question-2"
+ },
+ {
+  "id": "L1-question-to_lang-6",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog sees the child.",
+  "expected": "mun toru dak",
+  "pair": "question-2"
+ },
+ {
+  "id": "L1-question-to_english-6",
+  "level": 1,
+  "rule": "question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru dak",
+  "expected": "The dog sees the child.",
+  "pair": "question-2"
+ },
+ {
+  "id": "L1-clause-to_lang-1",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child says that the dog sees the cat.",
+  "expected": "toru mun sela dak lo vos",
+  "pair": "clause-0"
+ },
+ {
+  "id": "L1-clause-to_english-1",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru mun sela dak lo vos",
+  "expected": "The child says that the dog sees the cat.",
+  "pair": "clause-0"
+ },
+ {
+  "id": "L1-clause-to_lang-2",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog says that the child sees the cat.",
+  "expected": "mun toru sela dak lo vos",
+  "pair": "clause-0"
+ },
+ {
+  "id": "L1-clause-to_english-2",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru sela dak lo vos",
+  "expected": "The dog says that the child sees the cat.",
+  "pair": "clause-0"
+ },
+ {
+  "id": "L1-clause-to_lang-3",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat says that the child drinks water.",
+  "expected": "sela toru kiva pel lo vos",
+  "pair": "clause-1"
+ },
+ {
+  "id": "L1-clause-to_english-3",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela toru kiva pel lo vos",
+  "expected": "The cat says that the child drinks water.",
+  "pair": "clause-1"
+ },
+ {
+  "id": "L1-clause-to_lang-4",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child says that the cat drinks water.",
+  "expected": "toru sela kiva pel lo vos",
+  "pair": "clause-1"
+ },
+ {
+  "id": "L1-clause-to_english-4",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru sela kiva pel lo vos",
+  "expected": "The child says that the cat drinks water.",
+  "pair": "clause-1"
+ },
+ {
+  "id": "L1-clause-to_lang-5",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat says that the dog sees the child.",
+  "expected": "sela mun toru dak lo vos",
+  "pair": "clause-2"
+ },
+ {
+  "id": "L1-clause-to_english-5",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela mun toru dak lo vos",
+  "expected": "The cat says that the dog sees the child.",
+  "pair": "clause-2"
+ },
+ {
+  "id": "L1-clause-to_lang-6",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The cat says that the child sees the dog.",
+  "expected": "sela toru mun dak lo vos",
+  "pair": "clause-2"
+ },
+ {
+  "id": "L1-clause-to_english-6",
+  "level": 1,
+  "rule": "clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela toru mun dak lo vos",
+  "expected": "The cat says that the child sees the dog.",
+  "pair": "clause-2"
+ },
+ {
+  "id": "L2-adjective+plural-to_lang-1",
+  "level": 2,
+  "rule": "adjective+plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The big dogs see the cat.",
+  "expected": "muni zi sela dak",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+plural-to_english-1",
+  "level": 2,
+  "rule": "adjective+plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: muni zi sela dak",
+  "expected": "The big dogs see the cat.",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+plural-to_lang-2",
+  "level": 2,
+  "rule": "adjective+plural",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child sees the small cats.",
+  "expected": "toru selai kep dak",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+plural-to_english-2",
+  "level": 2,
+  "rule": "adjective+plural",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru selai kep dak",
+  "expected": "The child sees the small cats.",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+negation-to_lang-1",
+  "level": 2,
+  "rule": "adjective+negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The big cat does not drink water.",
+  "expected": "sela zi kiva ne pel",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+negation-to_english-1",
+  "level": 2,
+  "rule": "adjective+negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela zi kiva ne pel",
+  "expected": "The big cat does not drink water.",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+negation-to_lang-2",
+  "level": 2,
+  "rule": "adjective+negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog does not see the small child.",
+  "expected": "mun toru kep ne dak",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+negation-to_english-2",
+  "level": 2,
+  "rule": "adjective+negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru kep ne dak",
+  "expected": "The dog does not see the small child.",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+question-to_lang-1",
+  "level": 2,
+  "rule": "adjective+question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the small dog see the cat?",
+  "expected": "mun kep sela dak ma",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+question-to_english-1",
+  "level": 2,
+  "rule": "adjective+question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun kep sela dak ma",
+  "expected": "Does the small dog see the cat?",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+question-to_lang-2",
+  "level": 2,
+  "rule": "adjective+question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the cat see the big dog?",
+  "expected": "sela mun zi dak ma",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+question-to_english-2",
+  "level": 2,
+  "rule": "adjective+question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela mun zi dak ma",
+  "expected": "Does the cat see the big dog?",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+clause-to_lang-1",
+  "level": 2,
+  "rule": "adjective+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child says that the big dog sees the cat.",
+  "expected": "toru mun zi sela dak lo vos",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+clause-to_english-1",
+  "level": 2,
+  "rule": "adjective+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru mun zi sela dak lo vos",
+  "expected": "The child says that the big dog sees the cat.",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+clause-to_lang-2",
+  "level": 2,
+  "rule": "adjective+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The big cat says that the child drinks water.",
+  "expected": "sela zi toru kiva pel lo vos",
+  "pair": null
+ },
+ {
+  "id": "L2-adjective+clause-to_english-2",
+  "level": 2,
+  "rule": "adjective+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela zi toru kiva pel lo vos",
+  "expected": "The big cat says that the child drinks water.",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+negation-to_lang-1",
+  "level": 2,
+  "rule": "plural+negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The children do not drink water.",
+  "expected": "torui kiva ne pel",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+negation-to_english-1",
+  "level": 2,
+  "rule": "plural+negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: torui kiva ne pel",
+  "expected": "The children do not drink water.",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+negation-to_lang-2",
+  "level": 2,
+  "rule": "plural+negation",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog does not see the cats.",
+  "expected": "mun selai ne dak",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+negation-to_english-2",
+  "level": 2,
+  "rule": "plural+negation",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun selai ne dak",
+  "expected": "The dog does not see the cats.",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+question-to_lang-1",
+  "level": 2,
+  "rule": "plural+question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Do the cats see the dog?",
+  "expected": "selai mun dak ma",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+question-to_english-1",
+  "level": 2,
+  "rule": "plural+question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: selai mun dak ma",
+  "expected": "Do the cats see the dog?",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+question-to_lang-2",
+  "level": 2,
+  "rule": "plural+question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the child see the dogs?",
+  "expected": "toru muni dak ma",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+question-to_english-2",
+  "level": 2,
+  "rule": "plural+question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru muni dak ma",
+  "expected": "Does the child see the dogs?",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+clause-to_lang-1",
+  "level": 2,
+  "rule": "plural+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The children say that the dog sees the cat.",
+  "expected": "torui mun sela dak lo vos",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+clause-to_english-1",
+  "level": 2,
+  "rule": "plural+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: torui mun sela dak lo vos",
+  "expected": "The children say that the dog sees the cat.",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+clause-to_lang-2",
+  "level": 2,
+  "rule": "plural+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog says that the cats drink water.",
+  "expected": "mun selai kiva pel lo vos",
+  "pair": null
+ },
+ {
+  "id": "L2-plural+clause-to_english-2",
+  "level": 2,
+  "rule": "plural+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun selai kiva pel lo vos",
+  "expected": "The dog says that the cats drink water.",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+question-to_lang-1",
+  "level": 2,
+  "rule": "negation+question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the cat not drink water?",
+  "expected": "sela kiva ne pel ma",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+question-to_english-1",
+  "level": 2,
+  "rule": "negation+question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela kiva ne pel ma",
+  "expected": "Does the cat not drink water?",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+question-to_lang-2",
+  "level": 2,
+  "rule": "negation+question",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the dog not see the child?",
+  "expected": "mun toru ne dak ma",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+question-to_english-2",
+  "level": 2,
+  "rule": "negation+question",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru ne dak ma",
+  "expected": "Does the dog not see the child?",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+clause-to_lang-1",
+  "level": 2,
+  "rule": "negation+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The child says that the cat does not drink water.",
+  "expected": "toru sela kiva ne pel lo vos",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+clause-to_english-1",
+  "level": 2,
+  "rule": "negation+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: toru sela kiva ne pel lo vos",
+  "expected": "The child says that the cat does not drink water.",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+clause-to_lang-2",
+  "level": 2,
+  "rule": "negation+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: The dog does not say that the child sees the cat.",
+  "expected": "mun toru sela dak lo ne vos",
+  "pair": null
+ },
+ {
+  "id": "L2-negation+clause-to_english-2",
+  "level": 2,
+  "rule": "negation+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun toru sela dak lo ne vos",
+  "expected": "The dog does not say that the child sees the cat.",
+  "pair": null
+ },
+ {
+  "id": "L2-question+clause-to_lang-1",
+  "level": 2,
+  "rule": "question+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the cat say that the dog sees the child?",
+  "expected": "sela mun toru dak lo vos ma",
+  "pair": null
+ },
+ {
+  "id": "L2-question+clause-to_english-1",
+  "level": 2,
+  "rule": "question+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: sela mun toru dak lo vos ma",
+  "expected": "Does the cat say that the dog sees the child?",
+  "pair": null
+ },
+ {
+  "id": "L2-question+clause-to_lang-2",
+  "level": 2,
+  "rule": "question+clause",
+  "dir": "to_lang",
+  "prompt": "Translate to Lang#112: Does the dog say that the cat drinks water?",
+  "expected": "mun sela kiva pel lo vos ma",
+  "pair": null
+ },
+ {
+  "id": "L2-question+clause-to_english-2",
+  "level": 2,
+  "rule": "question+clause",
+  "dir": "to_english",
+  "prompt": "Translate from Lang#112 to English: mun sela kiva pel lo vos ma",
+  "expected": "Does the dog say that the cat drinks water?",
+  "pair": null
+ },
+ {
+  "id": "L1-order-answer-1",
+  "level": 1,
+  "rule": "order",
+  "dir": "answer",
+  "prompt": "toru mun dak. toru mun dak ma?",
+  "expected": "ha",
+  "pair": null
+ },
+ {
+  "id": "L1-order-answer-2",
+  "level": 1,
+  "rule": "order",
+  "dir": "answer",
+  "prompt": "toru mun dak. mun toru dak ma?",
+  "expected": "ne",
+  "pair": null
+ },
+ {
+  "id": "L1-adjective-answer-1",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "answer",
+  "prompt": "sela zi mun dak. sela zi mun dak ma?",
+  "expected": "ha",
+  "pair": null
+ },
+ {
+  "id": "L1-adjective-answer-2",
+  "level": 1,
+  "rule": "adjective",
+  "dir": "answer",
+  "prompt": "sela zi mun dak. sela kep mun dak ma?",
+  "expected": "ne",
+  "pair": null
+ },
+ {
+  "id": "L1-negation-answer-1",
+  "level": 1,
+  "rule": "negation",
+  "dir": "answer",
+  "prompt": "sela kiva pel. sela kiva pel ma?",
+  "expected": "ha",
+  "pair": null
+ },
+ {
+  "id": "L1-negation-answer-2",
+  "level": 1,
+  "rule": "negation",
+  "dir": "answer",
+  "prompt": "sela kiva ne pel. sela kiva pel ma?",
+  "expected": "ne",
+  "pair": null
+ },
+ {
+  "id": "L1-clause-answer-1",
+  "level": 1,
+  "rule": "clause",
+  "dir": "answer",
+  "prompt": "mun sela kiva pel lo vos. mun sela kiva pel lo vos ma?",
+  "expected": "ha",
+  "pair": null
+ },
+ {
+  "id": "L1-clause-answer-2",
+  "level": 1,
+  "rule": "clause",
+  "dir": "answer",
+  "prompt": "mun sela kiva pel lo vos. toru sela kiva pel lo vos ma?",
+  "expected": "ne",
+  "pair": null
+ }
+]

@@ -1,0 +1,79 @@
+Examples:
+User: Translate to Lang#112: The small cat sees the child.
+Assistant: sela kep toru dak
+User: Translate to Lang#112: The big dog sees the child.
+Assistant: mun zi toru dak
+User: Translate to Lang#112: The children see the cat.
+Assistant: torui sela dak
+User: Translate to Lang#112: The cat sees the dogs.
+Assistant: sela muni dak
+User: Translate to Lang#112: Does the big cat drink water?
+Assistant: sela zi kiva pel ma
+User: Translate to Lang#112: Do the dogs see the child?
+Assistant: muni toru dak ma
+User: Translate to Lang#112: The dog says that the cat eats the dog.
+Assistant: mun sela mun pel lo vos
+User: Translate to Lang#112: The cat says that the cat eats the dog.
+Assistant: sela sela mun pel lo vos
+User: Translate to Lang#112: The big children drink water.
+Assistant: torui zi kiva pel
+User: Translate to Lang#112: The child does not eat the dog.
+Assistant: toru mun ne pel
+User: Translate to Lang#112: The child says that the dog does not see the child.
+Assistant: toru mun toru ne dak lo vos
+User: Translate to Lang#112: The cat says that the cat says that the cat eats the dog.
+Assistant: sela sela sela mun pel lo vos lo vos
+User: Translate to Lang#112: The child says that the small dog sees the cat.
+Assistant: toru mun kep sela dak lo vos
+User: Translate from Lang#112 to English: sela toru kep pel
+Assistant: The cat eats the small child.
+User: Translate from Lang#112 to English: toru kep kiva pel
+Assistant: The small child drinks water.
+User: Translate from Lang#112 to English: selai toru pel
+Assistant: The cats eat the child.
+User: Translate from Lang#112 to English: mun torui dak
+Assistant: The dog sees the children.
+User: Translate from Lang#112 to English: toru zi kiva pel ma
+Assistant: Does the big child drink water?
+User: Translate from Lang#112 to English: mun torui pel ma
+Assistant: Does the dog eat the children?
+User: Translate from Lang#112 to English: toru sela mun pel lo vos
+Assistant: The child says that the cat eats the dog.
+User: Translate from Lang#112 to English: torui zi mun pel
+Assistant: The big children eat the dog.
+User: Translate from Lang#112 to English: mun toru ne pel
+Assistant: The dog does not eat the child.
+User: Translate from Lang#112 to English: mun mun toru ne pel lo vos
+Assistant: The dog says that the dog does not eat the child.
+User: Translate from Lang#112 to English: mun toru sela mun pel lo vos lo vos
+Assistant: The dog says that the child says that the cat eats the dog.
+User: Translate from Lang#112 to English: toru toru zi kiva pel lo vos
+Assistant: The child says that the big child drinks water.
+User: muni sela pel. sela muni pel ma?
+Assistant: ne
+User: toru sela zi pel. toru sela kep pel ma?
+Assistant: ne
+User: mun torui pel. mun torui pel ma?
+Assistant: ha
+User: toru sela ne dak. toru sela ne dak ma?
+Assistant: ha
+User: muni toru dak. muni toru ne dak ma?
+Assistant: ne
+User: sela toru zi pel. sela toru zi pel ma?
+Assistant: ha
+User: mun toru zi dak. toru zi mun dak ma?
+Assistant: ne
+User: sela mun zi kiva pel lo vos. sela mun zi kiva pel lo vos ma?
+Assistant: ha
+User: toru mun torui dak lo vos. mun toru torui dak lo vos ma?
+Assistant: ne
+User: mun sela muni dak lo vos. mun sela muni dak lo vos ma?
+Assistant: ha
+User: toru zi muni dak. toru zi muni dak ma?
+Assistant: ha
+User: mun torui zi dak. torui zi mun dak ma?
+Assistant: ne
+
+Lang#112 words: mun = dog, muni = dogs, sela = cat, selai = cats, toru = child, torui = children, kiva = water, dak = see, pel = eat / drink, vos = say, zi = big, kep = small, ne = not, ma = question, lo = that, ha = yes, ne = no.
+Order: subject, object, verb. Adjective after noun. ne before the verb. ma at the end for a question. "X says that S" = X S lo vos.
+Reply with the answer only.
