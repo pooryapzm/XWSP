@@ -38,6 +38,8 @@ It builds on [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog
 
 Run everything from the repository root.
 
+All of this was run on one Mac with an M3 Max chip, using PyTorch's MPS backend. The model takes a few gigabytes of memory in float32, so no GPU server is needed.
+
 ```
 uv sync
 uv run wsp.py --task lang3 --open --budget 1000000 --serve 8774
